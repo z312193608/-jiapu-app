@@ -1,0 +1,61 @@
+.family-tree-container {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.react-flow {
+  background: transparent;
+}
+
+/* ReactFlow 控制按钮 - 左下角 */
+.react-flow__controls {
+  position: fixed;
+  /* 再往中间收一些，避免太靠边 */
+  bottom: 40px !important;
+  left: 120px !important;
+  z-index: 999;
+}
+
+.react-flow__controls-button {
+  width: 50px;
+  height: 50px;
+  background: rgba(245, 230, 211, 0.95);
+  border: 2px solid #D4AF37;
+}
+
+.react-flow__controls-button:hover {
+  background: rgba(212, 175, 55, 0.95);
+}
+
+/* 小地图 - 右下角 */
+.react-flow__minimap {
+  position: fixed;
+  /* 再往中间收一些，避免太靠边 */
+  bottom: 40px !important;
+  right: 120px !important;
+  z-index: 999;
+  background: rgba(245, 230, 211, 0.95);
+  border: 2px solid #8B7355;
+  border-radius: 8px;
+}
+
+/* 边的样式 */
+.react-flow__edge-path {
+  stroke: #8B7355;
+  stroke-width: 3;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #D4AF37;
+  stroke-width: 4;
+}
+
+/* 连接点 */
+.react-flow__handle {
+  background: #D4AF37;
+  border: 2px solid #8B6314;
+  width: 8px;
+  height: 8px;
+}

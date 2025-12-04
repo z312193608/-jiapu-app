@@ -1,0 +1,91 @@
+.generation-nav {
+  position: fixed;
+  /* 往中间收一点，避免紧贴屏幕边缘 */
+  left: 60px;
+  /* 往下移一点，避免紧贴标题区域 */
+  top: 150px;
+  z-index: 1000;
+  background: rgba(245, 230, 211, 0.98);
+  border: 3px solid #D4AF37;
+  border-radius: 16px;
+  padding: 16px 12px;
+  box-shadow: 0 6px 20px rgba(139, 69, 19, 0.3);
+  max-height: calc(100vh - 130px);
+  overflow-y: auto;
+}
+
+.nav-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #8B6314;
+  text-align: center;
+  margin-bottom: 16px;
+  letter-spacing: 4px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #D4AF37;
+}
+
+.nav-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 14px;
+  background: linear-gradient(135deg, rgba(139, 99, 20, 0.8) 0%, rgba(212, 175, 55, 0.8) 100%);
+  border: 2px solid #D4AF37;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  min-width: 85px;
+}
+
+.nav-button:hover {
+  transform: translateX(5px) scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3), 0 0 20px rgba(212, 175, 55, 0.4);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.9) 0%, rgba(139, 99, 20, 0.9) 100%);
+}
+
+.nav-button.active {
+  background: linear-gradient(135deg, rgba(184, 49, 47, 0.9) 0%, rgba(139, 26, 26, 0.9) 100%);
+  transform: translateX(8px) scale(1.08);
+  box-shadow: 0 5px 15px rgba(184, 49, 47, 0.4), 0 0 25px rgba(212, 175, 55, 0.5);
+}
+
+.gen-number {
+  font-size: 22px;
+  font-weight: bold;
+  color: #FDF6E3;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.gen-label {
+  font-size: 16px;
+  color: #FDF6E3;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* 滚动条样式 */
+.generation-nav::-webkit-scrollbar {
+  width: 10px;
+}
+
+.generation-nav::-webkit-scrollbar-track {
+  background: rgba(245, 230, 211, 0.5);
+  border-radius: 5px;
+}
+
+.generation-nav::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 5px;
+}
+
+.generation-nav::-webkit-scrollbar-thumb:hover {
+  background: #8B6314;
+}

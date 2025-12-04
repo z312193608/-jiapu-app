@@ -1,0 +1,49 @@
+/* 古典中国色调 */
+:root {
+  /* 主色调 - 古书色系 */
+  --ancient-paper: #F5E6D3;
+  --ancient-yellow: #E8D4A0;
+  --ancient-brown: #8B6914;
+  --ancient-ink: #2C1810;
+  --ancient-red: #B8312F;
+  --ancient-gold: #D4AF37;
+  --border-color: #8B7355;
+  --shadow-color: rgba(44, 24, 16, 0.2);
+  
+  /* 宣纸纹理背景 */
+  --paper-texture: #FDF6E3;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "KaiTi", "楷体", "STKaiti", "Microsoft YaHei", serif;
+  background: linear-gradient(135deg, var(--paper-texture) 0%, var(--ancient-yellow) 100%);
+  color: var(--ancient-ink);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ancient-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ancient-brown);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ancient-ink);
+}
+
