@@ -25,7 +25,8 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          # Capacitor/Android Gradle 使用的是 Java 21，这里用 21 才能编译通过
+          java-version: 21
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
